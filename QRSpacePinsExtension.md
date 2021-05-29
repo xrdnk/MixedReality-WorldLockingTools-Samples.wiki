@@ -39,8 +39,8 @@ WorldLockingToolsを利用するのに必要な管理オブジェクト．
 
 ### QRCodeMiniManager
 
-Microsoft.MixedReality.QR.QRCodeWatcher のラッパークラス．
-QRCodeに対する読取・更新・削除(CRUD的な)を行っている．  
+Microsoft.MixedReality.QR.QRCodeWatcher のラッパークラス．  
+QRCodeに対する読取・更新・削除を行う管理コンポーネント．  
 
 ### QRSpacePinGroup
 
