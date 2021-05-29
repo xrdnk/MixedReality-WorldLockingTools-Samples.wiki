@@ -1,13 +1,13 @@
-## 概要
+# 概要
 
 WorldLockingTools-SamplesにあるQRSpacePinsを多少拡張したシーン．  
 アプリを起動し，QRコードを読み取るとQRコードのTransform情報に合わせて，  
 Unityのワールド空間との位置合わせが行われる．   
 本シーンは全てローカルで完結しているので，ネットワークの接続は必要ない．   
 
-## 利用方法
+# 利用方法
 
-### コンテンツ準備
+## コンテンツ準備
 
 位置合わせを行いたいコンテンツを準備する．コンテンツはモデル，舞台，ワールド，フィールド等の意味が含まれる．  
 
@@ -25,9 +25,9 @@ Unity側の準備
 
 QRコードは鉛直方向あるいは水平方向に平行にして（つまり壁や地面，机に貼る．斜めにしない）設置するのが推奨される．
 
-### World Locking Tools を用いた QRコード読み取り方法の解説
+## World Locking Tools を用いた QRコード読み取り方法の解説
 
-#### WorldLockingManager
+### WorldLockingManager
 
 WorldLocking.Core/Prefab で提供されている．  
 
@@ -35,16 +35,16 @@ WorldLockingContext.csコンポーネントがアタッチされているが，
 上辺はプロパティ設定が行うためだけにある，実質中身はWorldLockingManagerが担っている．  
 WorldLockingToolsを利用するのに必要な管理オブジェクト．  
 
-##### Adjustment Frame
+#### Adjustment Frame
 
-#### QRCodeMiniManager
+### QRCodeMiniManager
 
 Microsoft.MixedReality.QR.QRCodeWatcher のラッパークラス．
 QRCodeに対する読取・更新・削除(CRUD的な)を行っている．  
 
-#### QRSpacePinGroup
+### QRSpacePinGroup
 
 Inspectorを通してOrienterコンポーネントとQRCodeオブジェクトのTransform情報を参照する．  
 MarkerHighlightPrefabにはQRコードを発見した時に表示するオブジェクトを設定する．  
 
-#### Orienter と QRCode
+### Orienter と QRCode
