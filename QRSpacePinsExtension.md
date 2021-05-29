@@ -24,3 +24,27 @@ Unity側の準備
 1. 「Unity側の準備」手順4と同じ高さの所にQRCodeを貼る．高さは「地面からQRCodeの中心の距離」のことを言う．
 
 QRコードは鉛直方向あるいは水平方向に平行にして（つまり壁や地面，机に貼る．斜めにしない）設置するのが推奨される．
+
+### World Locking Tools を用いた QRコード読み取り方法の解説
+
+#### WorldLockingManager
+
+WorldLocking.Core/Prefab で提供されている．  
+
+WorldLockingContext.csコンポーネントがアタッチされているが，  
+上辺はプロパティ設定が行うためだけにある，実質中身はWorldLockingManagerが担っている．  
+WorldLockingToolsを利用するのに必要な管理オブジェクト．  
+
+##### Adjustment Frame
+
+#### QRCodeMiniManager
+
+Microsoft.MixedReality.QR.QRCodeWatcher のラッパークラス．
+QRCodeに対する読取・更新・削除(CRUD的な)を行っている．  
+
+#### QRSpacePinGroup
+
+Inspectorを通してOrienterコンポーネントとQRCodeオブジェクトのTransform情報を参照する．  
+MarkerHighlightPrefabにはQRコードを発見した時に表示するオブジェクトを設定する．  
+
+#### Orienter と QRCode
