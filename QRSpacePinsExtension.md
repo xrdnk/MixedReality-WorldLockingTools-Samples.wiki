@@ -1,6 +1,8 @@
-# QRSpacePinsExtension
+# 概要
 
-WorldLockingTools-SamplesにあるQRSpacePinsを多少拡張したシーン．</br>
-アプリを起動し，QRコードを読み取るとQRコードのTransform情報に合わせて，</br>
-Unityのワールド空間との位置合わせが行われる．
+WorldLockingTools-SamplesにあるQRSpacePinsを多少拡張したシーン．  
+アプリを起動し，QRコードを読み取るとQRコードのTransform情報に合わせて，Unityのワールド空間との位置合わせが行われる．
+
+# 利用方法
+
 
