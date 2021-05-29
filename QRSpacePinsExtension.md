@@ -3,7 +3,12 @@
 WorldLockingTools-SamplesにあるQRSpacePinsを多少拡張したシーン．  
 アプリを起動し，QRコードを読み取るとQRコードのTransform情報に合わせて，  
 Unityのワールド空間との位置合わせが行われる．   
-本シーンは全てローカルで完結しているので，ネットワークの接続は必要ない．   
+本シーンは全てローカルで完結しているので，ネットワークの接続は必要ない． 
+
+# 検証環境
+
+* Unity 2019.4.27f1
+* Legacy XR (XR Plugin Management を利用した場合は未検証)
 
 # 利用方法
 
