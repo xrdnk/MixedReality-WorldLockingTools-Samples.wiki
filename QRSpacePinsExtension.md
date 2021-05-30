@@ -3,6 +3,9 @@
 WorldLockingTools-SamplesにあるQRSpacePinsを多少拡張したシーン．  
 アプリを起動し，QRコードを読み取るとQRコードのTransform情報に合わせて，  
 Unityのワールド空間との位置合わせが行われる．   
+一度QRコード読み取りが完了すると，そこでSpacePinが打たれる．  
+SpacePinが複数あるとワールド空間がおかしくなるため，  
+SpacePinの更新(QRCode読み取り更新)を行う場合は，一度SpacePinをクリアする処理が現段階必要．  
 本シーンは全てローカルで完結しているので，ネットワークの接続は必要ない． 
 
 # 検証環境
